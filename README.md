@@ -18,7 +18,7 @@ This project is a front-end UI challenge where I aimed to recreate the "vibe" of
 ## 💻 How to Run Locally
 1.  **Clone the repository:**
     ```bash
-    git clone [https://github.com/your-username/your-repo-name.git](https://github.com/your-username/your-repo-name.git)
+    git clone [https://github.com/Youssef975825/FIFA-World-Cup-2022_Login.git]
     ```
 2.  **Open the project folder:**
     ```bash
