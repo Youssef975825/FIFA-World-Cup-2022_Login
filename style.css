@@ -1,0 +1,197 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+*{
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url(IMG/World\ Cup\ 2022.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position-y: 100%;
+}
+/* Start Header  */
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2{
+    padding: 0 50px;
+    font-size: 2.5em;
+    color: #fff;
+    user-select: none;
+}
+
+header .navigation{
+    padding: 0 50px;
+}
+
+header .navigation a{
+    position: relative;
+    margin: 0 20px;
+    font-size: 1.1em;
+    color: #0ef;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+header .navigation a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #0ef;
+    border-radius: 20px;
+    transform: scaleX(0);
+    transform-origin: bottom;
+    transition: 0.5s;
+}
+
+header .navigation a:hover::after{
+    transform: scaleX(1);
+}
+
+header .navigation .btnlogin{
+    width: 100px;
+    height: 40px;
+    border-radius: 20px;
+    font-size: 1.2em;
+    color: #fff;
+    font-weight: 600;
+    background: transparent;
+    cursor: pointer;
+}
+/* End Header  */
+
+.container{
+    position: absolute;
+    left: 220px;
+    width: 300px;
+    border: 3px solid #ffffff97;
+    border-radius: 20px;
+    backdrop-filter: blur(0px);
+    box-shadow: 0 0 150px #000;
+}
+
+
+
+.form-box{
+    position: relative;
+    width: 100%;
+    height: 400px;
+}
+
+.form-box .close-icon{
+    position: absolute;
+    top: 6px;
+    right: 6px;
+    font-size: 25px;
+    font-weight: 600;
+    color: #000000ce;
+    background: #fff;
+    border-bottom-left-radius: 20px;
+    cursor: pointer;
+}
+
+.form-box h2{
+    text-align: center;
+    color: #fff;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+.form-box .input-box{
+    position: relative;
+    width: 100%;
+    margin: 25px 20px;
+}
+
+
+.form-box .input-box input{
+    position: absolute;
+    width: 250px;
+    height: 30px;
+    background: transparent;
+    border: 2px solid #ffffff97;
+    border-radius: 20px;
+    transform: translateY(-20%);
+    font-size: 1em;
+}
+
+.form-box .input-box .icon{
+    transform: translateX(255px);
+    color: #fff;
+}
+
+.form-box .forgot-pass{
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.form-box .forgot-pass a{
+    text-decoration: none;
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.form-box .forgot-pass a:hover{
+    text-decoration: underline;
+}
+
+.form-box .forgot-pass label{
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.form-box .forgot-pass label input{
+    accent-color: rgb(43, 3, 9);
+}
+
+.form-box .btnlogin{
+    width: 200px;
+    height: 40px;
+    font-size: 1.1em;
+    color: #fff;
+    font-weight: 600;
+    background: #0ef;
+    margin: 0 50px;
+    border: 2px solid #ffffff97;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.form-box .register-link p{
+    text-align: center;
+    padding: 15px 0;
+    color: #fff;
+    font-size: 1.1em;
+    font-weight: 600;
+}
+
+.form-box .register-link p a{
+    text-decoration: none;
+    color: #fff;
+}
+
+.form-box .register-link p a:hover{
+    text-decoration: underline;
+}
